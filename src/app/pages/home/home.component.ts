@@ -11,7 +11,7 @@ export class HomeComponent implements AfterViewInit {
   
 
   indicadores = {
-    ingresos: 1264030,
+    ingresos: 150,
     ocupacionSalon: 85,
     clientesRecurrentes: 320,
     nuevosRegistros: 45
